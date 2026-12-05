@@ -1,0 +1,6 @@
+name = "ishango_pell"
+version = "0.1.0"
+defaultTargets = ["Ishango"]
+
+[[lean_lib]]
+name = "Ishango"
