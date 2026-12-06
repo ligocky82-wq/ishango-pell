@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "Ishango–Pell: a reproducible Pell reconstruction of the Ishango bones"
+type: software
+authors:
+  - given-names: Marek
+    family-names: Ligocký
+repository-code: "https://github.com/ligocky82-wq/ishango-pell"
+keywords:
+  - Ishango bone
+  - Pell equation
+  - modular arithmetic
+  - Lean 4
+  - reproducible research
