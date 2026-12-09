@@ -1,6 +1,8 @@
 # Ishango–Pell: a reproducible Pell reconstruction of the Ishango bones
 
-Mathematical reconstruction by Marek Ligocký.
+Mathematical reconstruction by Marek Ligocký. Software license: [MIT](LICENSE).
+
+[Stable v1.0.0 release and downloads](https://github.com/ligocky82-wq/ishango-pell/releases/tag/v1.0.0).
 
 Reproducible integer reconstruction of 22 transcribed groups from the two Ishango bones. The model uses the Pell equation `x² − 2y² = 1`, the seed `(3, 2)`, a linear generator, a quadratic check, and cycles modulo 20, 30 and 60. The calendar bridge connects these cycles to maximal closure moduli 140 and 27720.
 
@@ -29,8 +31,9 @@ The finite certificate includes the exact matrix orders (both columns), closure 
 
 ## Sources
 
-- Ishango: Pellův mechanismus obou kostí, v2.0.
-- Podstata kalendářů a univerzální Pellův cyklus, v4.0.
+- [Ishango: Pellův mechanismus obou kostí, v2.0](docs/Ishango_Pelluv_mechanismus_obou_kosti_v2.0.pdf).
+- [Podstata kalendářů a univerzální Pellův cyklus, v4.0](docs/Podstata_kalendaru_a_univerzalni_Pelluv_cyklus_v4_0_samostatna_prace.pdf).
+- [PDF manifest and SHA-256 checksums](docs/README.md).
 - Pole Q (developmental precursor).
 
 For archaeological context and published groupings of the first bone, see [Vladimir Pletser and Dirk Huylebrouck, *The Ishango Artefact: the Missing Base 12 Link* (1999)](https://forma.katachi-jp.com/pdf/1404/14040339.pdf).
